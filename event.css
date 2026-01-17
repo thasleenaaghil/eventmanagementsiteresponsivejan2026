@@ -1,0 +1,140 @@
+body{
+    background-color: rgb(242, 231, 213);
+    overflow-x: hidden;
+}
+.custom-navbar{
+     background-color: rgb(234, 215, 187);
+     
+}
+.carousel-anime{
+ padding-bottom: 250px;
+ 
+    overflow: hidden;
+    white-space: nowrap;
+}
+.carousel-anime h1 {
+    display: inline-block;
+    font-size: 80px;
+    text-shadow: 5px;
+    
+    padding-left: 100%;
+    animation: scroll-text 12s linear infinite;
+}
+@keyframes scroll-text{
+    0% {
+        transform:  translateX(0);
+    }
+    100%{
+        transform: translateX(-100%)
+    }
+}
+@media (max-width: 576px){
+   
+    .mobile-height{
+       
+        max-height: 400px;
+       object-position: center;
+       
+        
+    }
+   
+}
+.paragraph{
+    padding-top: 100px;
+    text-align: justify;
+    
+}
+@media (max-width: 576px){
+    .paragraph{
+        padding-top: 0px;
+        margin-top: 0px;
+        padding-left: 0px;
+       
+    }
+}
+
+.abt-btn:hover{
+    background-color: black;
+    color: white;
+}
+.card-img-top{
+   height: 280px;
+}
+
+.card{
+    width: 12rem;
+}
+
+@media (max-width: 576px){
+    .card{
+        margin-top: 18px;
+        width: 15rem;
+        margin-left: 0px;
+        padding: 0px;
+        
+    }
+   
+}
+.card-text{
+    font-weight: bold;
+}
+.card:hover{
+ height: 320px;
+ width: 13rem;
+
+}
+.border-line{
+    border-right: 1px white solid;
+    height: 300px;
+}
+.card-divider > .col-md-3{
+position: relative;
+}
+.card-divider > .col-md-3:not(:last-child)::after{
+    content: "";
+    position: absolute;
+    top: 15%;
+   right: 22%;
+    height: 70%;
+    width: 2px;
+    background-color: white;
+}
+@media (max-width: 576px){
+    .card-divider >.col-md-3::after{
+        display: none;
+    }
+}
+
+.img-test{
+width: 90px;
+height: 90px;
+border-radius: 50%;
+margin-left: 150px;
+}
+.para-test{
+    text-align: justify;
+    font-size: large;
+    margin-right: 50px;
+    font-weight: lighter;
+    font-style: italic;
+    color: rgb(92, 237, 14);
+}
+
+@media (max-width:576px){
+    .img-test{
+        margin-left: 0;
+    }
+}
+
+.contact{
+
+    
+    margin-top: 150px;
+    padding-left: 200px;
+}
+@media (max-width:576px){
+    .contact{
+        margin-top: 0px;
+        padding-left: 0px;
+    }
+}
